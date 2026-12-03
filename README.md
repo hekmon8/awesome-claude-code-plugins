@@ -194,6 +194,10 @@ Claude Code plugins are custom collections that can include:
 - **[NotFair](https://github.com/nowork-studio/NotFair)** - Open-source Claude Code skills for SEO, GEO, Google Ads, and Meta Ads; connects to live account data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP
   - Skills: [seo/](https://github.com/nowork-studio/NotFair/tree/main/seo), [google-ads/](https://github.com/nowork-studio/NotFair/tree/main/google-ads), [meta-ads/](https://github.com/nowork-studio/NotFair/tree/main/meta-ads)
   - Author: NotFair / nowork-studio
+- **[Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer)** - Website audit and content planning skills for Claude Code.
+  - Features: Technical SEO, AI-search readiness, structured data and broken link checks.
+  - Install: `/plugin install akii-seo-ai-search-optimizer --marketplace hekmon8/awesome-claude-code-plugins` (Claude Code 2.1.275 or later).
+  - Author: Akii. The plugin is MIT-licensed. Claude Code access has its own terms and pricing.
 
 ### Security
 
