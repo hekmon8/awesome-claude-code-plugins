@@ -194,6 +194,9 @@ Claude Code plugins are custom collections that can include:
 - **[NotFair](https://github.com/nowork-studio/NotFair)** - Open-source Claude Code skills for SEO, GEO, Google Ads, and Meta Ads; connects to live account data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP
   - Skills: [seo/](https://github.com/nowork-studio/NotFair/tree/main/seo), [google-ads/](https://github.com/nowork-studio/NotFair/tree/main/google-ads), [meta-ads/](https://github.com/nowork-studio/NotFair/tree/main/meta-ads)
   - Author: NotFair / nowork-studio
+- **[Kling AI](https://github.com/klingai-tech/claude-plugin)** - Official MIT-licensed Claude Code plugin and OAuth 2.1 remote MCP (`https://kling.ai/mcp/plugin`) for generating multi-shot marketing videos, product visuals, storyboards, and motion-controlled clips
+  - Remote MCP: `https://kling.ai/mcp/plugin` (OAuth 2.1) · Guide: https://kling.ai/app/mcp/guide
+  - Author: KLING AI (`klingai-tech`)
 
 ### Security
 
