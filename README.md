@@ -130,6 +130,12 @@ Claude Code plugins are custom collections that can include:
   - Domain-specific development agents
   - Workflow automation
 
+- **[IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp)** - `IMBAwallet/agent-mcp`
+  - MIT-licensed Claude Code plugin marketplace, `imba-agent` skill, and hosted Streamable HTTP MCP servers
+  - Keyless docs MCP (`https://imbawallet.com/mcp/docs`) + Ed25519 prepaid spend-only MCP (`https://imbawallet.com/mcp/spend`) with zero crypto-withdrawal endpoints
+  - Virtual Visa/Mastercard cards, 150+ country travel eSIMs, ~20,000 gift cards, and paid KYT screening (`tron_usdt`, `eth`, `btc`)
+  - Install: `/plugin marketplace add IMBAwallet/agent-mcp`
+
 - **[l3a0's Claude Code Plugins](https://github.com/l3a0/claude-plugins)** - `l3a0/claude-plugins`
   - kindle-highlights: verbatim, location-cited Kindle highlight export
   - Recovers the highlights Amazon's export limit truncates or hides
