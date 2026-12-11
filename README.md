@@ -152,6 +152,9 @@ Claude Code plugins are custom collections that can include:
 - **code-review** (Anthropic) - Automated code review with best practices
 - **refactor-assistant** - Safe refactoring with automated testing
 - **[claude-interactive](https://github.com/ahostbr/claude-interactive)** - Human-in-the-loop result filtering for search operations
+- **[allratestoday](https://github.com/AllRates-Today/claude-code-plugin)** - Fetches live and official exchange rates and adds currency support to a project
+  - Features: `/rate`, `/convert`, `/official-rate`, `/fx-history`, `/add-currency-support`, two skills and a hosted MCP server
+  - Author: AllRatesToday
 
 ### DevOps & CI/CD
 
