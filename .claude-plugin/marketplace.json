@@ -80,6 +80,21 @@
         "featured": false,
         "type": "plugin"
       }
+    },
+    {
+      "name": "lead-scorer-outreach",
+      "source": {
+        "source": "git-subdir",
+        "url": "nymphar-ai/lead-scorer-plugin",
+        "path": "plugins/lead-scorer-outreach"
+      },
+      "description": "Run marketing and sales from Claude Code with Lead Scorer’s hosted OAuth MCP server and 32 agent skills.",
+      "author": {
+        "name": "NYMPHAR.AI",
+        "url": "https://lead-scorer.com"
+      },
+      "homepage": "https://lead-scorer.com/mcp-server",
+      "license": "UNLICENSED"
     }
   ]
 }
