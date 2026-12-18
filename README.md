@@ -159,6 +159,11 @@ Claude Code plugins are custom collections that can include:
   - MIT; scripts send only place names and coordinates to Nominatim and OSRM; never books or pays
   - Install: `claude plugin marketplace add zhanggangyi1224/legwise`, then `claude plugin install legwise@legwise`
 
+- **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)** - `healthvietnam/healthvietnam.com`
+  - CC-BY-4.0 Claude Code plugin marketplace (`healthvietnam-skills`) bundling 5 clinical/nutrition `SKILL.md` skills and a zero-auth Streamable HTTP Remote MCP server (`https://healthvietnam.com/mcp`)
+  - Covers 37 stateless calculator APIs (WHO Asia-Pacific BMI, TDEE, CKD-EPI 2021 eGFR, ADAG HbA1c-to-eAG) across 8 live site languages; educational reference only (use non-PHI inputs with Remote MCP)
+  - Install: `claude plugin marketplace add healthvietnam/healthvietnam.com`, then `claude plugin install health-vietnam@healthvietnam-skills`
+
 ## Featured Plugins
 
 ### Marketing Growth
