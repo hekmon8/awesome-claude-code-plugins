@@ -159,6 +159,12 @@ Claude Code plugins are custom collections that can include:
   - MIT; scripts send only place names and coordinates to Nominatim and OSRM; never books or pays
   - Install: `claude plugin marketplace add zhanggangyi1224/legwise`, then `claude plugin install legwise@legwise`
 
+- **[Turbofy](https://github.com/turbofy-ai/turbofy-ai-plugin)** - Plugin marketplace for the Turbofy AI app builder: a hosted MCP server plus skills for building apps, data models, blocks and flows.
+  - Build internal tools and client portals from a Claude Code conversation
+  - Remote MCP at `https://mcp.turbofy.com/mcp`, sign-in with a Turbofy account on first use
+  - Also works in Codex, Cursor and OpenCode
+  - Install: `claude plugin marketplace add turbofy-ai/turbofy-ai-plugin`, then `claude plugin install turbofy@turbofy`
+
 ## Featured Plugins
 
 ### Marketing Growth
