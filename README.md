@@ -180,6 +180,9 @@ Claude Code plugins are custom collections that can include:
 - **[allratestoday](https://github.com/AllRates-Today/claude-code-plugin)** - Fetches live and official exchange rates and adds currency support to a project
   - Features: `/rate`, `/convert`, `/official-rate`, `/fx-history`, `/add-currency-support`, two skills and a hosted MCP server
   - Author: AllRatesToday
+- **[stackproof](https://github.com/beingRealFrank/stackproof)** - Free lite plugins for Drupal 11, Next.js + Supabase, Rails and Django that write a CLAUDE.md from the real repo and add a guard hook
+  - Features: `init` skill, first workflow skill, reviewer subagent, PreToolUse guard hook per stack; each kit was evaluated with and without the plugin on a pinned public repository
+  - Author: Frank Gilroy
 
 ### DevOps & CI/CD
 
