@@ -210,6 +210,11 @@ Claude Code plugins are custom collections that can include:
 - **task-tracker** - Issue and task management integration
 - **sprint-planner** - Agile sprint planning assistance
 - **standup-helper** - Daily standup report generation
+- **[taskade](https://github.com/taskade/skills)** - Build, check and fix Taskade Genesis apps, AI agents and automations in a Taskade workspace
+  - Features: skills such as `taskade-launch-app`, which takes a goal in one sentence to an app with a live link; hosted Taskade MCP server with OAuth sign-in, on every Taskade plan, Free included
+  - Requirements: a Taskade account; the tools read and change data in the workspace that you connect
+  - Install: `claude plugin marketplace add taskade/skills`, then `claude plugin install taskade@taskade-skills`
+  - Author: Taskade
 - **[workkit](https://github.com/ITW-Creative-Works/workkit)** - Runs GitHub Issues as a pipeline: an agent crew specs, builds, reviews and ships each issue
   - Features: triage, spec, build, review and ship skills; guard hooks; scout, worker and verifier agents
   - Author: ITW Creative Works
