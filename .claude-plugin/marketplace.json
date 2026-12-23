@@ -24,7 +24,13 @@
       "homepage": "https://github.com/IEZhu/Agents/tree/main/plugins/agents-core",
       "repository": "https://github.com/IEZhu/Agents",
       "license": "MIT",
-      "keywords": ["personas", "agents", "workflows", "repository-memory", "mcp"],
+      "keywords": [
+        "personas",
+        "agents",
+        "workflows",
+        "repository-memory",
+        "mcp"
+      ],
       "metadata": {
         "category": "Development Tools",
         "featured": false,
@@ -91,7 +97,13 @@
       "homepage": "https://github.com/cpj-dev/dsh-plugin-cc",
       "repository": "https://github.com/cpj-dev/dsh-plugin-cc",
       "license": "MIT",
-      "keywords": ["deepseek", "dsh", "code-review", "delegation", "bridge"],
+      "keywords": [
+        "deepseek",
+        "dsh",
+        "code-review",
+        "delegation",
+        "bridge"
+      ],
       "strict": false,
       "metadata": {
         "category": "Testing & Quality",
@@ -113,6 +125,34 @@
       },
       "homepage": "https://lead-scorer.com/mcp-server",
       "license": "UNLICENSED"
+    },
+    {
+      "name": "martllm",
+      "source": "./plugins/martllm",
+      "description": "MCP tools, a skill per task and a keyless price catalog for images, video ads, music, speech and 3D. Signs in through the browser instead of a copied key.",
+      "author": {
+        "name": "MartLLM",
+        "url": "https://martllm.com"
+      },
+      "homepage": "https://martllm.com/docs/claude-plugin",
+      "repository": "https://github.com/AL-Global-Org/martllm-claude-plugin",
+      "license": "MIT",
+      "keywords": [
+        "ai-video",
+        "ai-image",
+        "image-editing",
+        "music",
+        "text-to-speech",
+        "3d",
+        "video-ads",
+        "model-prices",
+        "mcp"
+      ],
+      "metadata": {
+        "category": "content-creation",
+        "featured": false,
+        "type": "plugin"
+      }
     }
   ]
 }
