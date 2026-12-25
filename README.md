@@ -159,6 +159,13 @@ Claude Code plugins are custom collections that can include:
   - MIT; scripts send only place names and coordinates to Nominatim and OSRM; never books or pays
   - Install: `claude plugin marketplace add zhanggangyi1224/legwise`, then `claude plugin install legwise@legwise`
 
+- **[MartLLM](https://github.com/AL-Global-Org/martllm-claude-plugin)** - `AL-Global-Org/martllm-claude-plugin`
+  - MCP tools for product images, short ad videos, music, speech and 3D from inside Claude Code
+  - Signs in through the browser instead of a copied key; a keyless model-price catalog comes with it
+  - One skill per task plus `/martllm:balance`; also works in Cowork and the Claude app
+  - MIT; API calls are paid per call with a quote shown before the call runs, no free tier
+  - Install: `claude plugin marketplace add AL-Global-Org/martllm-claude-plugin`, then `claude plugin install martllm@martllm`
+
 ## Featured Plugins
 
 ### Marketing Growth
