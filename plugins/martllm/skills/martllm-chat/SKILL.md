@@ -1,6 +1,6 @@
 ---
 name: martllm-chat
-description: Call any text model (Claude, GPT, Gemini, DeepSeek, GLM, Qwen, Kimi and others) through MartLLM's OpenAI-compatible API at api.martllm.com. Use when the user wants to send a prompt to a model MartLLM serves, write or fix code that calls a chat model through MartLLM, point the OpenAI or Anthropic SDK at MartLLM, pick a chat model id, or fix a MartLLM chat error.
+description: Call any text model (Gemini, DeepSeek, GLM, Qwen, Kimi and others) through MartLLM's OpenAI-compatible API at api.martllm.com. Use when the user wants to send a prompt to a model MartLLM serves, write or fix code that calls a chat model through MartLLM, point the OpenAI or Anthropic SDK at MartLLM, pick a chat model id, or fix a MartLLM chat error.
 ---
 
 <!-- martllm-plugin-note -->
@@ -92,12 +92,14 @@ curl -sS https://api.martllm.com/v1/chat/completions \
 The answer is the OpenAI shape: the text is in `choices[0].message.content`, and `usage.cost_usd` is
 what the request cost in US dollars (also the `X-UberLLM-Cost-USD` response header on an answer that
 is not streamed). `"stream": true` works; the last usage chunk carries the cost. MartLLM is a
-marketplace with no fixed price, so one call is billed what the provider that answered charged:
+marketplace with no fixed price, so one call is billed the price of the offer that answered:
 `usage.cost_note`, only when the call cost more than the cheapest offer at the time, says why and how
 to cap it (`provider.max_price`). The 7-day `input_usd`/`output_usd` is an average, not a cap.
 
 Useful options on any request:
 
+- `"validate": true`: a free check. Nothing is sent to a model or charged; the answer is the price
+  (`cost_usd`, `max_cost_usd`) and `unknown_fields` (fields that look like typos).
 - `"max_tokens"`: caps the answer, and so the cost.
 - `"models": ["<id>", "<id>"]`: backup models, tried in order only when the one before cannot be
   served right now. At most 5 across `model` and `models`.

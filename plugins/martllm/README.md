@@ -70,7 +70,7 @@ Each tool says in its own description whether it spends, and tools that spend ar
 
 ## Costs
 
-MartLLM is prepaid. A request costs what its provider charged for it, and the price is shown before anything
+MartLLM is prepaid. A request costs the price of the offer that served it, and the price is shown before anything
 is made; requests that fail are not billed. Adding credit has a payment fee of 5.5% + $0.50, down to 1.9% + $0.50 at higher ranks. Requests sent through
 MartLLM are served by third-party providers. Prices: https://martllm.com/pricing.
 

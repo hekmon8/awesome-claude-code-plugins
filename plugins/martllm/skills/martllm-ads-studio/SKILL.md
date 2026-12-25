@@ -195,7 +195,7 @@ done
 ```
 
 - `done`: go to step 7.
-- `waiting` (only with `"work": "steps"`): it stopped for a yes. `jq .waiting` gives `for`
+- `waiting` (only with `"work": "steps"`, or `"script"`: once, after the plan; with `keep_script`, `.waiting.lines` has each shot's original words `was` next to `now`): it stopped for a yes. `jq .waiting` gives `for`
   (`plan`, `pictures` or `budget`), `total_usd`, `next_usd` and at `pictures` the `pictures`.
   Show them and the price, ask the user, and on a yes:
   `curl -sS -X POST -H "Authorization: Bearer $MARTLLM_API_KEY" -H "Content-Type: application/json" -d '{"for":"plan"}' https://api.martllm.com/v1/studio/runs/$RUN/continue`
