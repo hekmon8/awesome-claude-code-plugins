@@ -17,6 +17,7 @@
   - [Documentation](#documentation)
   - [Project Management](#project-management)
   - [Marketing & Growth](#marketing--growth)
+  - [Job Search & Careers](#job-search--careers)
   - [Security](#security)
 - [Creating Plugins](#creating-plugins)
 - [Examples](#examples)
@@ -307,6 +308,13 @@ Claude Code plugins are custom collections that can include:
   - Features: Technical SEO, AI-search readiness, structured data and broken link checks.
   - Install: `/plugin install akii-seo-ai-search-optimizer --marketplace hekmon8/awesome-claude-code-plugins` (Claude Code 2.1.275 or later).
   - Author: Akii. The plugin is MIT-licensed. Claude Code access has its own terms and pricing.
+
+### Job Search & Careers
+
+- **[OpeningsFirst](https://github.com/arpitpatel25/openingsfirst-mcp)** - Job search from Claude Code: new jobs from employers' own career pages in the US and India, résumé tailoring, application prep and follow-ups
+  - Features: 20 skills, 9 commands and a hosted MCP server at https://openingsfirst.com/mcp (OAuth sign-in); nothing is submitted or sent without your yes
+  - Install: `/plugin install openingsfirst --marketplace arpitpatel25/openingsfirst-mcp`
+  - Author: OpeningsFirst · plugin MIT, hosted server closed source; one full application free, then a paid membership
 
 ### Security
 
