@@ -237,6 +237,10 @@ Claude Code plugins are custom collections that can include:
   - Website: https://trysocialcue.com/?utm_source=awesome-claude-code-plugins&utm_medium=directory · Free plugin, optional Pro ($19/mo); source-available (PolyForm Shield)
   - Author: Mark Rieck
 
+- **[ThreadFox Lite](https://github.com/amflimited/threadfox-lite)** - Claude Code plugin with read-only Reddit research MCP tools (subreddit rules, community search, account standing, post status) and a skill for posting within community rules
+  - Skills: [reddit-rules-first/](https://github.com/amflimited/threadfox-lite/tree/main/skills/reddit-rules-first)
+  - Author: ThreadFox / amflimited
+
 ### Security
 
 - **security-scan** (Anthropic) - Security vulnerability analysis
