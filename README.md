@@ -181,6 +181,10 @@ Claude Code plugins are custom collections that can include:
   - Bundles a skill that tells Claude when to reach for spm, plus the local `spm mcp` server (12 tools to create, start, stop, inspect and read logs of services)
   - Needs the `spm` binary on `PATH` (single Go binary for Linux, macOS and Windows); MIT; runs locally, no telemetry
   - Install: `claude plugin marketplace add eyvant/spm`, then `claude plugin install spm@eyvant-spm`
+- **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)** - `healthvietnam/healthvietnam.com`
+  - CC-BY-4.0 Claude Code plugin marketplace (`healthvietnam-skills`) bundling 5 clinical/nutrition `SKILL.md` skills and a zero-auth Streamable HTTP Remote MCP server (`https://healthvietnam.com/mcp`)
+  - Covers 37 stateless calculator APIs (WHO Asia-Pacific BMI, TDEE, CKD-EPI 2021 eGFR, ADAG HbA1c-to-eAG) across 8 live site languages; educational reference only (use non-PHI inputs with Remote MCP)
+  - Install: `claude plugin marketplace add healthvietnam/healthvietnam.com`, then `claude plugin install health-vietnam@healthvietnam-skills`
 
 ## Featured Plugins
 
