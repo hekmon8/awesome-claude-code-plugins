@@ -1,7 +1,7 @@
 {
   "name": "martllm",
   "displayName": "MartLLM",
-  "version": "1.2.3",
+  "version": "1.2.4",
   "description": "Make and edit pictures, start videos and music, make video ads and price any request with your MartLLM account. Includes a keyless price catalog, the MartLLM skill and one skill per task.",
   "author": {
     "name": "MartLLM",
@@ -11,9 +11,23 @@
   "homepage": "https://martllm.com/docs/claude-plugin",
   "repository": "https://github.com/AL-Global-Org/martllm-claude-plugin",
   "license": "MIT",
-  "keywords": ["ai video", "ai image", "image editing", "music", "text to speech", "3d", "video ads", "model prices", "mcp", "api"],
+  "keywords": [
+    "ai video",
+    "ai image",
+    "image editing",
+    "music",
+    "text to speech",
+    "3d",
+    "video ads",
+    "model prices",
+    "mcp",
+    "api"
+  ],
   "network": {
-    "hosts": ["martllm.com", "api.martllm.com"]
+    "hosts": [
+      "martllm.com",
+      "api.martllm.com"
+    ]
   },
   "icon": "./assets/logo.png",
   "documentationUrl": "https://martllm.com/docs/claude-plugin",
