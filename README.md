@@ -284,6 +284,10 @@ Claude Code plugins are custom collections that can include:
 - **[Leadsets Skills](https://github.com/leadsets/leadsets-skills)** - GTM skills for Claude Code that build prospect lists, enrich and verify contacts, research accounts and keep CRM records clean with the Leadsets remote MCP server
   - Skills: [skills/](https://github.com/leadsets/leadsets-skills/tree/main/skills) · MCP: https://mcp.leadsets.ai · MIT
   - Author: Leadsets
+- **[GSC PAP](https://github.com/aliarifsoydas/gsc-pap-claude-plugin)** - Six SEO skills and a hosted MCP server for your own Search Console, GA4 and Bing data
+  - Skills: weekly SEO report, quick wins, traffic drop diagnosis, indexing audit, AI search visibility, organic conversions
+  - Install: `/plugin marketplace add aliarifsoydas/gsc-pap-claude-plugin` then `/plugin install gsc-pap@gsc-pap` · Google sign-in in the browser, read-only on Google and Bing
+  - Author: GSC PAP · plugin MIT, hosted server closed source, free
 - **[Social Cue](https://github.com/mrieck/socialcue-claude-plugin)** - Social media marketing from Claude Code: drives a dedicated Chrome profile to find Reddit, Hacker News and X threads worth joining, scores them against your product and drafts replies in your voice for review in a local dashboard
   - Install: `/plugin marketplace add mrieck/claude-plugins` then `/plugin install socialcue@productive-mark` · Commands: `/socialcue-setup`, `/socialdiscovery`
   - Website: https://trysocialcue.com/?utm_source=awesome-claude-code-plugins&utm_medium=directory · Free plugin, optional Pro ($19/mo); source-available (PolyForm Shield)
