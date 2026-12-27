@@ -176,6 +176,11 @@ Claude Code plugins are custom collections that can include:
   - Python signatures, docstrings and source from the project's interpreter; TypeScript declarations from node_modules; installed versions
   - Python 3.11+ standard library only; offline and read-only; MIT
   - Install: `/plugin install installed-api --marketplace ajwann/installed-api`
+- **[spm](https://github.com/eyvant/spm)** - `eyvant/spm`
+  - spm: run dev servers, workers, bots and scheduled jobs as persistent native services (systemd user units, macOS LaunchAgents, Windows services) instead of `&`/`nohup` shells that die with the session
+  - Bundles a skill that tells Claude when to reach for spm, plus the local `spm mcp` server (12 tools to create, start, stop, inspect and read logs of services)
+  - Needs the `spm` binary on `PATH` (single Go binary for Linux, macOS and Windows); MIT; runs locally, no telemetry
+  - Install: `claude plugin marketplace add eyvant/spm`, then `claude plugin install spm@eyvant-spm`
 
 ## Featured Plugins
 
