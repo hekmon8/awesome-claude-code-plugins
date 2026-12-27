@@ -171,6 +171,11 @@ Claude Code plugins are custom collections that can include:
   - Remote MCP at `https://mcp.turbofy.com/mcp`, sign-in with a Turbofy account on first use
   - Also works in Codex, Cursor and OpenCode
   - Install: `claude plugin marketplace add turbofy-ai/turbofy-ai-plugin`, then `claude plugin install turbofy@turbofy`
+- **[installed-api](https://github.com/ajwann/installed-api)** - `ajwann/installed-api`
+  - installed-api: MCP tools that answer API questions from the packages installed in the project instead of model memory
+  - Python signatures, docstrings and source from the project's interpreter; TypeScript declarations from node_modules; installed versions
+  - Python 3.11+ standard library only; offline and read-only; MIT
+  - Install: `/plugin install installed-api --marketplace ajwann/installed-api`
 
 ## Featured Plugins
 
