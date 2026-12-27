@@ -196,6 +196,10 @@ Claude Code plugins are custom collections that can include:
 - **[stackproof](https://github.com/beingRealFrank/stackproof)** - Free lite plugins for Drupal 11, Next.js + Supabase, Rails and Django that write a CLAUDE.md from the real repo and add a guard hook
   - Features: `init` skill, first workflow skill, reviewer subagent, PreToolUse guard hook per stack; each kit was evaluated with and without the plugin on a pinned public repository
   - Author: Frank Gilroy
+- **tree-ring-memory** - Local-first agent memory recall, capture, audit, and forgetting guidance
+  - Location: `plugins/tree-ring-memory`
+  - Features: Memory recall, evidence-backed capture, audit/redaction/deletion, DOX/Revolve dry-run sync
+  - Author: TerminallyLazy
 
 ### DevOps & CI/CD
 
