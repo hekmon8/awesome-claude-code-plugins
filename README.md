@@ -226,6 +226,9 @@ Claude Code plugins are custom collections that can include:
 - **[Lead Scorer Outreach](https://github.com/nymphar-ai/lead-scorer-plugin)** - Connect Claude Code to one workspace for inbound and outbound acquisition. Monitor industry conversations, prepare comments, schedule reviewed LinkedIn posts, qualify leads and track deals.
   - The plugin bundles 32 skills and a hosted MCP server. Connecting requires Lead Scorer OAuth. Enrichment and some campaign tools use credits.
   - [Install from the publisher](https://lead-scorer.com/mcp-server) · NYMPHAR.AI · proprietary
+- **[LinkedCamp MCP](https://github.com/LinkedCamp/linkedcamp-mcp)** - LinkedIn and email outreach for B2B lead generation agencies from Claude Code: campaigns, sequences, the unified inbox, leads and reports
+  - Remote: https://mcp.linkedcamp.com/mcp (Streamable HTTP) · Docs: https://docs.linkedcamp.com/mcp/overview · OAuth 2.1 or API key; requires a Pro or Agency plan
+  - Author: LinkedCamp
 - **[BuyWhere MCP](https://github.com/BuyWhere/buywhere-mcp)** - Real-time SEA product search and price comparison MCP for shopping agents
   - Remote: https://api.buywhere.ai/mcp · Docs: https://github.com/BuyWhere/buywhere-mcp#quick-start · `npx -y @buywhere/mcp-server` (requires `BUYWHERE_API_KEY`)
   - Author: BuyWhere
