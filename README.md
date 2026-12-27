@@ -200,6 +200,9 @@ Claude Code plugins are custom collections that can include:
   - Location: `plugins/tree-ring-memory`
   - Features: Memory recall, evidence-backed capture, audit/redaction/deletion, DOX/Revolve dry-run sync
   - Author: TerminallyLazy
+- **[Aident Loadout](https://aident.ai)** - Gives Claude Code (and Codex, Cursor, ChatGPT) 1,000+ apps and 400+ expert-built Skills through one reusable setup; credentials stay in Aident Vault and every action is logged in Audit
+  - Remote: https://loadout.aident.ai/mcp · `claude mcp add --transport http aident https://loadout.aident.ai/mcp` · Skills: [Aident-AI/aident-skill](https://github.com/Aident-AI/aident-skill)
+  - Author: Aident AI
 
 ### DevOps & CI/CD
 
