@@ -277,6 +277,10 @@ Claude Code plugins are custom collections that can include:
 - **[looot](https://github.com/loootai/looot-plugin)** - Claude Code plugin and remote MCP server for work email, phone, company and people enrichment, Google results and web page reading from one prepaid balance
   - Remote: https://api.looot.ai/mcp · Docs: https://docs.looot.ai · Paid, prepaid from $5 (sign in with OAuth or use a Bearer key)
   - Author: looot
+- **[PageToVid](https://github.com/PageToVid/claude-plugins)** - Turn any web page into a narrated MP4 video with AI voice-over and captions
+  - Features: `/video`, `/animate`, `/edit`, `/howto`, `/show`; remote MCP at https://pagetovid.com/mcp (OAuth 2.1); captions in 13 languages; 16:9, 9:16, 1:1, 4:5
+  - Install: `/plugin marketplace add PageToVid/claude-plugins`, then `/plugin install pagetovid@pagetovid`
+  - Author: PageToVid
 
 ### Security
 
