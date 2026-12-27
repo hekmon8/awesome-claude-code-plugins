@@ -274,6 +274,9 @@ Claude Code plugins are custom collections that can include:
 - **[ThreadFox Lite](https://github.com/amflimited/threadfox-lite)** - Claude Code plugin with read-only Reddit research MCP tools (subreddit rules, community search, account standing, post status) and a skill for posting within community rules
   - Skills: [reddit-rules-first/](https://github.com/amflimited/threadfox-lite/tree/main/skills/reddit-rules-first)
   - Author: ThreadFox / amflimited
+- **[looot](https://github.com/loootai/looot-plugin)** - Claude Code plugin and remote MCP server for work email, phone, company and people enrichment, Google results and web page reading from one prepaid balance
+  - Remote: https://api.looot.ai/mcp · Docs: https://docs.looot.ai · Paid, prepaid from $5 (sign in with OAuth or use a Bearer key)
+  - Author: looot
 
 ### Security
 
