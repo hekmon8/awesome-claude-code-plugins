@@ -295,6 +295,10 @@ Claude Code plugins are custom collections that can include:
   - Features: `/video`, `/animate`, `/edit`, `/howto`, `/show`; remote MCP at https://pagetovid.com/mcp (OAuth 2.1); captions in 13 languages; 16:9, 9:16, 1:1, 4:5
   - Install: `/plugin marketplace add PageToVid/claude-plugins`, then `/plugin install pagetovid@pagetovid`
   - Author: PageToVid
+- **[Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer)** - Website audit and content planning skills for Claude Code.
+  - Features: Technical SEO, AI-search readiness, structured data and broken link checks.
+  - Install: `/plugin install akii-seo-ai-search-optimizer --marketplace hekmon8/awesome-claude-code-plugins` (Claude Code 2.1.275 or later).
+  - Author: Akii. The plugin is MIT-licensed. Claude Code access has its own terms and pricing.
 
 ### Security
 

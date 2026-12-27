@@ -231,6 +231,33 @@
         "hooks"
       ],
       "category": "productivity"
+    },
+    {
+      "name": "akii-seo-ai-search-optimizer",
+      "source": {
+        "source": "github",
+        "repo": "akii-technologies-ltd/akii-seo-ai-search-optimizer",
+        "sha": "aed4de4e3beb80b812c82f628e5a40c36477f15c"
+      },
+      "description": "Audit site SEO and AI-search readiness from Claude Code. Check links and structured data, and plan content.",
+      "version": "3.0.4",
+      "author": {
+        "name": "Akii",
+        "url": "https://akii.com"
+      },
+      "license": "MIT",
+      "keywords": [
+        "seo",
+        "aeo",
+        "geo",
+        "claude-code"
+      ],
+      "strict": false,
+      "metadata": {
+        "category": "Marketing & Growth",
+        "featured": false,
+        "type": "plugin"
+      }
     }
   ]
 }
