@@ -308,6 +308,9 @@ Claude Code plugins are custom collections that can include:
   - Features: Technical SEO, AI-search readiness, structured data and broken link checks.
   - Install: `/plugin install akii-seo-ai-search-optimizer --marketplace hekmon8/awesome-claude-code-plugins` (Claude Code 2.1.275 or later).
   - Author: Akii. The plugin is MIT-licensed. Claude Code access has its own terms and pricing.
+- **[Grades.com Reviews](https://github.com/smart-sites/grades-reviews-mcp)** - Review management for businesses from Claude Code: read reviews from Google and other review sites, draft and post replies, send review requests and see what AI assistants say about the business
+  - Install: `/plugin marketplace add smart-sites/grades-reviews-mcp` then `/plugin install grades-reviews@grades` · Remote: https://mcp.grades.com/mcp (Streamable HTTP) · Docs: https://www.grades.com/developers/mcp
+  - OAuth sign-in or a secret API key; requires a Grades.com paid plan (14-day trial) · Author: Grades.com · plugin Apache-2.0, hosted server closed source
 
 ### Job Search & Careers
 
