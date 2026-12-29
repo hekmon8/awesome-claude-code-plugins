@@ -222,6 +222,10 @@ Claude Code plugins are custom collections that can include:
 - **[Aident Loadout](https://aident.ai)** - Gives Claude Code (and Codex, Cursor, ChatGPT) 1,000+ apps and 400+ expert-built Skills through one reusable setup; credentials stay in Aident Vault and every action is logged in Audit
   - Remote: https://loadout.aident.ai/mcp · `claude mcp add --transport http aident https://loadout.aident.ai/mcp` · Skills: [Aident-AI/aident-skill](https://github.com/Aident-AI/aident-skill)
   - Author: Aident AI
+- **[whatishipped](https://github.com/selan-ai/whatishipped)** - Recreates an iOS or Android app's UI from its code, checked against the app's own screenshots
+  - Install: `/plugin marketplace add selan-ai/whatishipped`
+  - Features: Every screen, state, component and journey of the app, drawn as it ships
+  - Author: [Selan](https://github.com/selan-ai)
 
 ### DevOps & CI/CD
 
