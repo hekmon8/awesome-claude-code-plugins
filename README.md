@@ -186,6 +186,11 @@ Claude Code plugins are custom collections that can include:
   - CC-BY-4.0 Claude Code plugin marketplace (`healthvietnam-skills`) bundling 5 clinical/nutrition `SKILL.md` skills and a zero-auth Streamable HTTP Remote MCP server (`https://healthvietnam.com/mcp`)
   - Covers 37 stateless calculator APIs (WHO Asia-Pacific BMI, TDEE, CKD-EPI 2021 eGFR, ADAG HbA1c-to-eAG) across 8 live site languages; educational reference only (use non-PHI inputs with Remote MCP)
   - Install: `claude plugin marketplace add healthvietnam/healthvietnam.com`, then `claude plugin install health-vietnam@healthvietnam-skills`
+- **[Outscraper](https://github.com/outscraper/outscraper-mcp-server)** - `outscraper/outscraper-mcp-server`
+  - outscraper-local-business-counts: counts and small samples of local businesses from the Outscraper Business Catalog, through a read-only hosted MCP server with no account or API key
+  - outscraper-enrichment: company size, industry and revenue lookup by domain, plus email and phone checks; needs an Outscraper account
+  - MIT; requests go to Outscraper's hosted servers
+  - Install: `claude plugin marketplace add outscraper/outscraper-mcp-server`, then `claude plugin install outscraper-local-business-counts@outscraper`
 
 ## Featured Plugins
 
