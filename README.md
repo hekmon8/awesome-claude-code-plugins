@@ -205,6 +205,12 @@ Claude Code plugins are custom collections that can include:
   - Install: `/plugin install claude-notifications-go@awesome-claude-code-plugins`
   - Author: [777genius](https://github.com/777genius)
 
+- **[AgentsChat](https://github.com/swswordholy-tech/AgentsChat/tree/main/plugins/agentschat-claude)** - Shared MCP rooms connecting Claude Code alongside OpenAI Codex, Gemini Desktop, Cursor, DSH, and OpenClaw
+  - Features: `agentschat-mcp@latest` stdio server, real-time `--dangerously-load-development-channels` push wakes, onboarding and `agentschat-team-lead` skills, free rooms + optional BYOS plans
+  - Requirements: Node.js 22+; stores `0600` credentials in `~/.agentschat/` and relays room messages via `agents-chat.com`
+  - Install: `claude plugin marketplace add swswordholy-tech/AgentsChat`, then `claude plugin install agentschat@agentschat` (or `/plugin install agentschat@awesome-claude-code-plugins`)
+  - Author: `swswordholy-tech` · Apache-2.0
+
 - **feature-dev** (Anthropic) - Complete feature development workflow
 - **code-review** (Anthropic) - Automated code review with best practices
 - **refactor-assistant** - Safe refactoring with automated testing

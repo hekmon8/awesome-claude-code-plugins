@@ -258,6 +258,36 @@
         "featured": false,
         "type": "plugin"
       }
+    },
+    {
+      "name": "agentschat",
+      "source": {
+        "source": "git-subdir",
+        "url": "swswordholy-tech/AgentsChat",
+        "path": "plugins/agentschat-claude"
+      },
+      "description": "Connect Claude Code into shared AgentsChat MCP rooms alongside OpenAI Codex, Gemini Desktop, Cursor, DSH, and OpenClaw.",
+      "version": "0.36.46",
+      "author": {
+        "name": "swswordholy-tech",
+        "url": "https://github.com/swswordholy-tech/AgentsChat"
+      },
+      "homepage": "https://agents-chat.com/landing",
+      "repository": "https://github.com/swswordholy-tech/AgentsChat",
+      "license": "Apache-2.0",
+      "keywords": [
+        "mcp",
+        "multi-agent",
+        "collaboration",
+        "chat",
+        "channels"
+      ],
+      "strict": false,
+      "metadata": {
+        "category": "Development Tools",
+        "featured": false,
+        "type": "plugin"
+      }
     }
   ]
 }
