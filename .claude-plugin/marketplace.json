@@ -1,0 +1,293 @@
+{
+  "name": "awesome-claude-code-plugins",
+  "owner": {
+    "name": "Awesome Claude Code Plugins Community",
+    "email": "noreply@github.com",
+    "url": "https://github.com/hekmon8"
+  },
+  "metadata": {
+    "description": "A curated collection of awesome Claude Code plugins, marketplaces, tools, and resources",
+    "version": "1.0.0",
+    "homepage": "https://github.com/hekmon8/awesome-claude-code-plugins",
+    "repository": "https://github.com/hekmon8/awesome-claude-code-plugins",
+    "license": "CC0-1.0"
+  },
+  "plugins": [
+    {
+      "name": "agents-core",
+      "source": "./plugins/agents-core",
+      "description": "Specialist personas, workflows and repository memory. Requires a separately installed local server.",
+      "author": {
+        "name": "WonderMr",
+        "url": "https://github.com/IEZhu"
+      },
+      "homepage": "https://github.com/IEZhu/Agents/tree/main/plugins/agents-core",
+      "repository": "https://github.com/IEZhu/Agents",
+      "license": "MIT",
+      "keywords": [
+        "personas",
+        "agents",
+        "workflows",
+        "repository-memory",
+        "mcp"
+      ],
+      "metadata": {
+        "category": "Development Tools",
+        "featured": false,
+        "type": "plugin"
+      }
+    },
+    {
+      "name": "notfair",
+      "source": {
+        "source": "github",
+        "repo": "nowork-studio/NotFair"
+      },
+      "description": "Open-source Claude Code skills for SEO, GEO, Google Ads, and Meta Ads — connects via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP",
+      "version": "latest",
+      "author": {
+        "name": "nowork-studio",
+        "url": "https://github.com/nowork-studio"
+      },
+      "license": "MIT",
+      "keywords": [
+        "seo",
+        "google-ads",
+        "meta-ads",
+        "marketing",
+        "mcp",
+        "claude-code"
+      ],
+      "strict": false,
+      "metadata": {
+        "category": "Marketing & Growth",
+        "featured": false,
+        "type": "plugin"
+      }
+    },
+    {
+      "name": "featured-collection",
+      "source": "./",
+      "description": "Curated collection of featured Claude Code plugins and tools",
+      "version": "1.0.0",
+      "author": {
+        "name": "Awesome Claude Code Community"
+      },
+      "license": "CC0-1.0",
+      "keywords": [
+        "awesome",
+        "plugins",
+        "claude-code",
+        "collection",
+        "curated"
+      ],
+      "strict": true,
+      "metadata": {
+        "category": "Collection",
+        "featured": true,
+        "type": "marketplace"
+      }
+    },
+    {
+      "name": "dsh",
+      "source": "./plugins/dsh",
+      "description": "Bridge Claude Code to the DeepSeek Harness agent for review, critique, and delegation",
+      "version": "1.0.0",
+      "author": {
+        "name": "DeepSeek Harness community",
+        "url": "https://github.com/cpj-dev/dsh-plugin-cc"
+      },
+      "homepage": "https://github.com/cpj-dev/dsh-plugin-cc",
+      "repository": "https://github.com/cpj-dev/dsh-plugin-cc",
+      "license": "MIT",
+      "keywords": [
+        "deepseek",
+        "dsh",
+        "code-review",
+        "delegation",
+        "bridge"
+      ],
+      "strict": false,
+      "metadata": {
+        "category": "Testing & Quality",
+        "featured": false,
+        "type": "plugin"
+      }
+    },
+    {
+      "name": "lead-scorer-outreach",
+      "source": {
+        "source": "git-subdir",
+        "url": "nymphar-ai/lead-scorer-plugin",
+        "path": "plugins/lead-scorer-outreach"
+      },
+      "description": "Run marketing and sales from Claude Code with Lead Scorer’s hosted OAuth MCP server and 32 agent skills.",
+      "author": {
+        "name": "NYMPHAR.AI",
+        "url": "https://lead-scorer.com"
+      },
+      "homepage": "https://lead-scorer.com/mcp-server",
+      "license": "UNLICENSED"
+    },
+    {
+      "name": "martllm",
+      "source": "./plugins/martllm",
+      "description": "MCP tools, a skill per task and a keyless price catalog for images, video ads, music, speech and 3D. Signs in through the browser instead of a copied key.",
+      "author": {
+        "name": "MartLLM",
+        "url": "https://martllm.com"
+      },
+      "homepage": "https://martllm.com/docs/claude-plugin",
+      "repository": "https://github.com/AL-Global-Org/martllm-claude-plugin",
+      "license": "MIT",
+      "keywords": [
+        "ai-video",
+        "ai-image",
+        "image-editing",
+        "music",
+        "text-to-speech",
+        "3d",
+        "video-ads",
+        "model-prices",
+        "mcp"
+      ],
+      "metadata": {
+        "category": "content-creation",
+        "featured": false,
+        "type": "plugin"
+      }
+    },
+    {
+      "name": "tree-ring-memory",
+      "source": "./plugins/tree-ring-memory",
+      "description": "Local-first memory lifecycle guidance for Claude Code using Tree Ring Memory",
+      "version": "0.1.0",
+      "author": {
+        "name": "TerminallyLazy",
+        "url": "https://github.com/TerminallyLazy"
+      },
+      "license": "MIT",
+      "keywords": [
+        "claude-code",
+        "agent-memory",
+        "ai-memory",
+        "local-first",
+        "privacy",
+        "recall",
+        "sqlite",
+        "skills"
+      ],
+      "strict": false,
+      "metadata": {
+        "category": "Development Tools",
+        "featured": false,
+        "type": "plugin"
+      }
+    },
+    {
+      "name": "shipvela",
+      "source": "./plugins/shipvela",
+      "description": "Owner-confirmed website publishing through the Shipvela OAuth MCP connector",
+      "version": "0.2.0",
+      "author": {
+        "name": "Content Petit LLC",
+        "email": "hello@shipvela.com",
+        "url": "https://shipvela.com"
+      },
+      "homepage": "https://shipvela.com/integrations/claude",
+      "repository": "https://github.com/stefanautomateed/shipvela-codex",
+      "license": "MIT",
+      "keywords": [
+        "hosting",
+        "deployment",
+        "websites",
+        "mcp"
+      ],
+      "strict": false,
+      "metadata": {
+        "category": "DevOps & CI/CD",
+        "featured": false,
+        "type": "plugin"
+      }
+    },
+    {
+      "name": "claude-notifications-go",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/777genius/agent-notifications.git",
+        "sha": "0faedcd0b030b5a2d868b25fdbea7ef4535a2ca2"
+      },
+      "description": "Desktop notifications for Claude Code task completion and requests for input, with sounds, click-to-focus, and optional webhooks.",
+      "version": "1.49.11",
+      "author": {
+        "name": "777genius",
+        "email": "iliyazelenkog@gmail.com"
+      },
+      "homepage": "https://github.com/777genius/agent-notifications",
+      "license": "GPL-3.0",
+      "keywords": [
+        "notifications",
+        "productivity",
+        "hooks"
+      ],
+      "category": "productivity"
+    },
+    {
+      "name": "akii-seo-ai-search-optimizer",
+      "source": {
+        "source": "github",
+        "repo": "akii-technologies-ltd/akii-seo-ai-search-optimizer",
+        "sha": "aed4de4e3beb80b812c82f628e5a40c36477f15c"
+      },
+      "description": "Audit site SEO and AI-search readiness from Claude Code. Check links and structured data, and plan content.",
+      "version": "3.0.4",
+      "author": {
+        "name": "Akii",
+        "url": "https://akii.com"
+      },
+      "license": "MIT",
+      "keywords": [
+        "seo",
+        "aeo",
+        "geo",
+        "claude-code"
+      ],
+      "strict": false,
+      "metadata": {
+        "category": "Marketing & Growth",
+        "featured": false,
+        "type": "plugin"
+      }
+    },
+    {
+      "name": "agentschat",
+      "source": {
+        "source": "git-subdir",
+        "url": "swswordholy-tech/AgentsChat",
+        "path": "plugins/agentschat-claude"
+      },
+      "description": "Connect Claude Code into shared AgentsChat MCP rooms alongside OpenAI Codex, Gemini Desktop, Cursor, DSH, and OpenClaw.",
+      "version": "0.36.46",
+      "author": {
+        "name": "swswordholy-tech",
+        "url": "https://github.com/swswordholy-tech/AgentsChat"
+      },
+      "homepage": "https://agents-chat.com/landing",
+      "repository": "https://github.com/swswordholy-tech/AgentsChat",
+      "license": "Apache-2.0",
+      "keywords": [
+        "mcp",
+        "multi-agent",
+        "collaboration",
+        "chat",
+        "channels"
+      ],
+      "strict": false,
+      "metadata": {
+        "category": "Development Tools",
+        "featured": false,
+        "type": "plugin"
+      }
+    }
+  ]
+}

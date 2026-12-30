@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "martllm": {
+      "type": "http",
+      "url": "https://api.martllm.com/mcp/connect",
+      "headersHelper": "sh \"${CLAUDE_PLUGIN_ROOT}/scripts/key-header.sh\""
+    },
+    "martllm-prices": {
+      "type": "http",
+      "url": "https://api.martllm.com/mcp/public"
+    }
+  }
+}
